@@ -1,0 +1,8 @@
+{
+  "name": "Apex ESS — Unified Employee Portal",
+  "description": "Enterprise Employee Self-Service Dashboard with AI voice access, leave applications, attendance regularization, canteen tokens, work efficiency metrics, and factory gate passes.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
